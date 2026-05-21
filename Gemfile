@@ -41,7 +41,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Image processing
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
 
 # Development and test tools
 group :development, :test do
